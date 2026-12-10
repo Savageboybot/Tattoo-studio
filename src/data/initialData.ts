@@ -1,53 +1,56 @@
 import { Artist, Appointment, StudioReview, ClientProfile, ReferenceImage } from '../types';
 
-export const HERO_IMAGE = '/src/assets/images/hero_tattoo_studio_1792389118597.jpg';
-export const ARTIST_ELENA_IMG = '/src/assets/images/tattoo_artist_elena_1792389120992.jpg';
-export const ARTIST_MARCUS_IMG = '/src/assets/images/tattoo_artist_marcus_1792389119570.jpg';
-export const INSPO_BOTANICAL_IMG = '/src/assets/images/tattoo_inspo_botanical_1792389120369.jpg';
-export const INSPO_BLACKWORK_IMG = '/src/assets/images/tattoo_inspo_blackwork_1792389120741.jpg';
+export const HERO_IMAGE = '/src/assets/images/hero_futuristic_atelier_1796941469873.jpg';
+export const ARTIST_ELENA_IMG = '/src/assets/images/artist_elena_futuristic_1796941469175.jpg';
+export const ARTIST_MARCUS_IMG = '/src/assets/images/artist_marcus_futuristic_1796941469829.jpg';
+export const ARTIST_ROWAN_IMG = '/src/assets/images/artist_rowan_futuristic_1796941470188.jpg';
+export const INSPO_BOTANICAL_IMG = '/src/assets/images/inspo_cyber_botanical_1796941471243.jpg';
+export const INSPO_BLACKWORK_IMG = '/src/assets/images/inspo_sacred_lattice_1796941470609.jpg';
+export const INSPO_FLORA_ARCHIVE_IMG = '/src/assets/images/tattoo_inspo_botanical_1792389120369.jpg';
+export const INSPO_CELESTIAL_ARCHIVE_IMG = '/src/assets/images/tattoo_inspo_blackwork_1792389120741.jpg';
 
 export const INITIAL_ARTISTS: Artist[] = [
   {
     id: 'artist-elena',
     name: 'Elena Vance',
-    title: 'Senior Botanical & Illustrative Specialist',
+    title: 'Senior Botanical & Bio-Line Specialist',
     specialty: 'Botanical & Illustrative',
-    bio: 'Specializing in delicate botanical flora, single-needle linework, and soft-whip shading. Trained in fine art illustration in Florence before transitioning to tattoo mastery.',
+    bio: 'Specializing in precision botanical flora, biomechanical linework, and micro-stippled gradients. Trained in architectural drafting and fine art illustration before founding the studio.',
     hourlyRate: 180,
     depositRequired: 100,
     avatarUrl: ARTIST_ELENA_IMG,
     experienceYears: 9,
     rating: 4.98,
     reviewCount: 142,
-    portfolioTags: ['Fine Line', 'Floral Anatomy', 'Single Needle', 'Stippling']
+    portfolioTags: ['Fine Line', 'Bio-Botanical', 'Single Needle', 'Vector Stippling']
   },
   {
     id: 'artist-marcus',
     name: 'Marcus Thorne',
-    title: 'Lead Dark Blackwork & Geometric Artist',
+    title: 'Lead Dark Blackwork & Geometric Architect',
     specialty: 'Dark Blackwork & Geometric',
-    bio: 'Pioneer of high-contrast sacred geometry, heavy solid black saturation, and architectural mandalas engineered to contour the human musculoskeletal flow.',
+    bio: 'Pioneer of high-contrast sacred geometry, dense solid-black saturation, and algorithmic mandalas engineered to follow human musculoskeletal planes.',
     hourlyRate: 200,
     depositRequired: 120,
     avatarUrl: ARTIST_MARCUS_IMG,
     experienceYears: 12,
     rating: 4.95,
     reviewCount: 198,
-    portfolioTags: ['Blackwork', 'Sacred Geometry', 'Mandalas', 'Sleeve Flow']
+    portfolioTags: ['Blackwork', 'Sacred Lattice', 'Orbitals', 'Sleeve Mapping']
   },
   {
     id: 'artist-rowan',
     name: 'Rowan Jin',
-    title: 'Micro-Realism & Fine Line Resident',
+    title: 'Micro-Realism & Neo-Precision Resident',
     specialty: 'Fine-Line & Micro-Realism',
-    bio: 'Focused on miniature architectural portraits, classical Renaissance statues, and micro-realistic wildlife with obsessive single-pass precision.',
+    bio: 'Focused on miniature sculptural portraits, anatomical studies, and high-definition single-pass micro-realism calibrated for long-term clarity.',
     hourlyRate: 190,
     depositRequired: 100,
-    avatarUrl: 'https://images.unsplash.com/photo-1534528741775-53994a69daeb?auto=format&fit=crop&w=400&q=80',
+    avatarUrl: ARTIST_ROWAN_IMG,
     experienceYears: 7,
     rating: 4.96,
     reviewCount: 116,
-    portfolioTags: ['Micro-Realism', 'Statue Detail', 'Fine Needle', 'Custom Typo']
+    portfolioTags: ['Micro-Realism', 'Sculptural Detail', 'Fine Needle', 'Precision Type']
   }
 ];
 
@@ -55,26 +58,26 @@ export const CURATED_INSPO_LIBRARY: ReferenceImage[] = [
   {
     id: 'inspo-1',
     url: INSPO_BOTANICAL_IMG,
-    name: 'Alpine Fern & Wild Meadow Rose Stencil Flash',
-    notes: 'Micro-stippled petals, crisp single-needle stem lines, natural curvature.'
+    name: 'Bio-Botanical Iris & Fern Vector Stencil',
+    notes: 'Fine botanical anatomy fused with precision orbital vector lines and micro-dotwork.'
   },
   {
     id: 'inspo-2',
     url: INSPO_BLACKWORK_IMG,
-    name: 'Celestial Sacred Geometry & Lunar Cycles',
-    notes: 'Solid black saturation, precise geometric framing, dotwork gradient.'
+    name: 'Isometric Celestial Lattice & Concentric Orbits',
+    notes: 'Architectural geometry framing, concentric planetary tracks, razor-sharp dotwork gradients.'
   },
   {
     id: 'inspo-3',
-    url: 'https://images.unsplash.com/photo-1598371839696-5c5bb00bdc28?auto=format&fit=crop&w=600&q=80',
-    name: 'Neo-Traditional Mountain & Raven Outline',
-    notes: 'Bold linework with dynamic weight variation, ideal for shoulder or outer bicep.'
+    url: INSPO_FLORA_ARCHIVE_IMG,
+    name: 'Alpine Fern & Wild Meadow Rose Stencil Flash',
+    notes: 'Crisp single-needle botanical stem lines with organic forearm curvature.'
   },
   {
     id: 'inspo-4',
-    url: 'https://images.unsplash.com/photo-1611501275019-9b5cda994e8d?auto=format&fit=crop&w=600&q=80',
-    name: 'Minimalist Constellation & Fine Orbit Coordinates',
-    notes: 'Subtle clean lines, ideal for inner wrist or collarbone.'
+    url: INSPO_CELESTIAL_ARCHIVE_IMG,
+    name: 'Sacred Moon Phases & Symmetrical Blackwork',
+    notes: 'High-contrast solid black saturation calibrated for spine or upper back.'
   }
 ];
 
@@ -104,7 +107,7 @@ export const INITIAL_APPOINTMENTS: Appointment[] = [
     date: '2026-10-24',
     timeSlot: '11:00 AM - 2:30 PM',
     tattooDetails: {
-      conceptDescription: 'A custom botanical piece combining wild mountain roses, delicate fern leaves, and micro-stippled shading following the natural muscle line of the inner forearm.',
+      conceptDescription: 'A custom bio-botanical piece combining iris petals, delicate fern leaves, and fine vector arcs contoured along the natural muscle line of the inner forearm.',
       placement: 'Forearm (Inner / Outer)',
       size: 'Medium (4" - 6")',
       style: 'Botanical & Illustrative',
@@ -114,8 +117,8 @@ export const INITIAL_APPOINTMENTS: Appointment[] = [
         {
           id: 'ref-1',
           url: INSPO_BOTANICAL_IMG,
-          name: 'Primary Inspo: Wild Rose & Fern Flash',
-          notes: 'Focus on the curved fern branch for the wrist taper.'
+          name: 'Primary Inspo: Bio-Botanical Vector Flash',
+          notes: 'Focus on the curved fern spiral and fine orbital arcs for wrist taper.'
         }
       ],
       artistSketches: [
@@ -125,7 +128,7 @@ export const INITIAL_APPOINTMENTS: Appointment[] = [
           title: 'Draft Stencil - Version 1 (Placement Contoured)',
           version: 1,
           uploadedAt: '2026-10-18T14:30:00Z',
-          notes: 'Elena: "Here is your initial stencil draft! I adjusted the stem curve to wrap gently around your inner forearm contour. Please review and approve or suggest revisions."',
+          notes: 'Elena: "Here is your initial stencil draft! I calibrated the vector arcs and fern curvature to wrap cleanly around your inner forearm contour."',
           isApproved: false
         }
       ]
@@ -152,7 +155,7 @@ export const INITIAL_APPOINTMENTS: Appointment[] = [
         status: 'sketch_in_progress',
         title: 'Drawing & Composition',
         timestamp: 'Oct 18, 2026 · 10:15 AM',
-        description: 'Elena is actively illustrating the custom floral composition contoured to forearm anatomical lines.',
+        description: 'Elena is drafting the bespoke bio-botanical composition contoured to forearm anatomical lines.',
         completed: true
       },
       {
@@ -225,7 +228,7 @@ export const INITIAL_APPOINTMENTS: Appointment[] = [
     date: '2026-11-05',
     timeSlot: '2:00 PM - 6:00 PM',
     tattooDetails: {
-      conceptDescription: 'Sacred geometry celestial spine piece featuring aligned moon phases with high-density blackwork and sacred geometry lattice.',
+      conceptDescription: 'Isometric geometric spine piece featuring concentric celestial orbits and precision architectural latticework.',
       placement: 'Spine / Upper Back',
       size: 'Large (7" - 10")',
       style: 'Dark Blackwork & Geometric',
@@ -235,8 +238,8 @@ export const INITIAL_APPOINTMENTS: Appointment[] = [
         {
           id: 'ref-2',
           url: INSPO_BLACKWORK_IMG,
-          name: 'Lunar Phases & Geometric Lattice',
-          notes: 'Align along vertical vertebrae line.'
+          name: 'Concentric Orbits & Isometric Lattice',
+          notes: 'Align central orbital axis along vertical vertebrae line.'
         }
       ],
       artistSketches: [
@@ -246,7 +249,7 @@ export const INITIAL_APPOINTMENTS: Appointment[] = [
           title: 'Final Master Stencil - Approved',
           version: 2,
           uploadedAt: '2026-10-15T11:00:00Z',
-          notes: 'Marcus: "Lattice proportions calibrated to your upper spine measurements."',
+          notes: 'Marcus: "Orbital proportions calibrated to your upper spine measurements."',
           isApproved: true
         }
       ]
@@ -273,14 +276,14 @@ export const INITIAL_APPOINTMENTS: Appointment[] = [
         status: 'sketch_in_progress',
         title: 'Drawing & Mathematical Grid',
         timestamp: 'Oct 14, 2026 · 11:00 AM',
-        description: 'Marcus constructed the symmetrical lunar lattice to match spinal curvature.',
+        description: 'Marcus constructed the symmetrical orbital lattice to match spinal curvature.',
         completed: true
       },
       {
         status: 'sketch_ready_for_review',
         title: 'Draft Stencil Review',
         timestamp: 'Oct 15, 2026 · 11:00 AM',
-        description: 'Client reviewed lunar orbit spacing.',
+        description: 'Client reviewed concentric orbital spacing.',
         completed: true
       },
       {
@@ -328,9 +331,9 @@ export const INITIAL_REVIEWS: StudioReview[] = [
     artistName: 'Elena Vance',
     rating: 5,
     date: 'October 14, 2026',
-    tattooTitle: 'Wild Dogwood & Honeybee Linework',
+    tattooTitle: 'Bio-Botanical Iris & Vector Arcs',
     placement: 'Right Collarbone & Shoulder',
-    comment: 'The digital sketch preview process gave me complete confidence before stepping into the studio. Elena made two minor adjustments to the petal angles within hours. The studio hygiene and healing aftercare pack were exemplary.',
+    comment: 'The digital stencil preview gave me total precision before stepping into the studio. Elena refined two vector intersections within hours. The studio architecture and healing protocol were seamless.',
     imageUrl: INSPO_BOTANICAL_IMG,
     verifiedBooking: true
   },
@@ -341,9 +344,9 @@ export const INITIAL_REVIEWS: StudioReview[] = [
     artistName: 'Marcus Thorne',
     rating: 5,
     date: 'October 8, 2026',
-    tattooTitle: 'Fibonacci Spiral & Sacred Mandala',
+    tattooTitle: 'Isometric Lattice & Celestial Orbit',
     placement: 'Full Calf & Shin',
-    comment: 'Marcus is an absolute technician. The upfront fee calculation was transparent, the automated email reminders kept me prepared, and the calendar sync dropped straight into my phone. The saturated blacks healed rich and crisp.',
+    comment: 'Marcus is an absolute technician. The upfront fee breakdown was transparent, the automated reminders kept me prepared, and the calendar sync dropped straight into my phone. Every concentric line healed razor sharp.',
     imageUrl: INSPO_BLACKWORK_IMG,
     verifiedBooking: true
   },
@@ -356,8 +359,8 @@ export const INITIAL_REVIEWS: StudioReview[] = [
     date: 'September 28, 2026',
     tattooTitle: 'Micro Fine-Line Fern Sprig',
     placement: 'Inner Forearm',
-    comment: 'I uploaded three reference sketches and Elena fused them into a one-of-a-kind design that followed my arm anatomy naturally. Being able to track status and approve the sketch online made this the smoothest tattoo experience I have ever had.',
-    imageUrl: INSPO_BOTANICAL_IMG,
+    comment: 'I uploaded three reference sketches and Elena fused them into a singular design that followed my arm anatomy naturally. Tracking the drawing status and approving the stencil online made the entire booking effortless.',
+    imageUrl: INSPO_FLORA_ARCHIVE_IMG,
     verifiedBooking: true
   }
 ];

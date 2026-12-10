@@ -1,9 +1,23 @@
 import { Appointment, ClientProfile, StudioReview, AppointmentStatus, ArtistSketch, EmailReminder } from '../types';
-import { INITIAL_APPOINTMENTS, DEFAULT_CLIENT_PROFILE, INITIAL_REVIEWS } from '../data/initialData';
+import { INITIAL_APPOINTMENTS, DEFAULT_CLIENT_PROFILE, INITIAL_REVIEWS, ARTIST_ELENA_IMG, ARTIST_MARCUS_IMG, ARTIST_ROWAN_IMG, INSPO_BOTANICAL_IMG, INSPO_BLACKWORK_IMG } from '../data/initialData';
 
 const APPOINTMENTS_KEY = 'atelier_noir_appointments';
 const CLIENT_KEY = 'atelier_noir_client_profile';
 const REVIEWS_KEY = 'atelier_noir_reviews';
+
+const LEGACY_IMAGE_MAP: Record<string, string> = {
+  '/src/assets/images/tattoo_artist_elena_1792389120992.jpg': ARTIST_ELENA_IMG,
+  '/src/assets/images/tattoo_artist_marcus_1792389119570.jpg': ARTIST_MARCUS_IMG,
+  '/src/assets/images/tattoo_inspo_botanical_1792389120369.jpg': INSPO_BOTANICAL_IMG,
+  '/src/assets/images/tattoo_inspo_blackwork_1792389120741.jpg': INSPO_BLACKWORK_IMG
+};
+
+function upgradeImageUrl(url?: string): string | undefined {
+  if (!url) return url;
+  if (LEGACY_IMAGE_MAP[url]) return LEGACY_IMAGE_MAP[url];
+  if (url.includes('images.unsplash.com')) return ARTIST_ROWAN_IMG;
+  return url;
+}
 
 export function getStoredAppointments(): Appointment[] {
   try {
@@ -12,7 +26,22 @@ export function getStoredAppointments(): Appointment[] {
       localStorage.setItem(APPOINTMENTS_KEY, JSON.stringify(INITIAL_APPOINTMENTS));
       return INITIAL_APPOINTMENTS;
     }
-    return JSON.parse(raw);
+    const parsed: Appointment[] = JSON.parse(raw);
+    return parsed.map(apt => ({
+      ...apt,
+      artistAvatar: upgradeImageUrl(apt.artistAvatar) || ARTIST_ELENA_IMG,
+      tattooDetails: {
+        ...apt.tattooDetails,
+        referenceImages: apt.tattooDetails.referenceImages.map(ref => ({
+          ...ref,
+          url: upgradeImageUrl(ref.url) || INSPO_BOTANICAL_IMG
+        })),
+        artistSketches: apt.tattooDetails.artistSketches.map(sk => ({
+          ...sk,
+          url: upgradeImageUrl(sk.url) || INSPO_BOTANICAL_IMG
+        }))
+      }
+    }));
   } catch {
     return INITIAL_APPOINTMENTS;
   }
@@ -83,7 +112,11 @@ export function getStoredReviews(): StudioReview[] {
       localStorage.setItem(REVIEWS_KEY, JSON.stringify(INITIAL_REVIEWS));
       return INITIAL_REVIEWS;
     }
-    return JSON.parse(raw);
+    const parsed: StudioReview[] = JSON.parse(raw);
+    return parsed.map(rev => ({
+      ...rev,
+      imageUrl: upgradeImageUrl(rev.imageUrl)
+    }));
   } catch {
     return INITIAL_REVIEWS;
   }
